@@ -2,33 +2,46 @@
 __pycache__/
 *.pyc
 *.pyo
-
-# Environnements
-venv/
+*.pyd
 .venv/
+venv/
 venv-iopaint/
 
-# modèles IA
+# Editors
+.vscode/
+
+# Model / training artifacts
 *.pt
 *.pth
 *.ckpt
+*.bin
 
-# dossiers lourds
+# Datasets / generated data
+*.zip
+dataset*.jsonl
+train.jsonl
+val.jsonl
+test.jsonl
+data/
+outputs/
+
+# Local AI / Claude / caches
+.claude/
+.cache/
+
+# Large external components or local deps
 lama/
 sam/
 Segmentation_Instance/
-pipeline/
 
-# datasets
-data/
-datasets/
+# Logs
+*.log
 
-# outputs
-outputs/
-
-# IDE
-.idea/
-.vscode/
-
-# macOS
+# OS
 .DS_Store
+# Virtual environments everywhere
+**/venv/
+**/venv_sd/
+**/.venv/
+**/lib64
+pipeline/venv_sd/
